@@ -79,6 +79,8 @@ All summary JSONs are stored in [`results/`](results/).
 | `deepseek-v4.1-flash` | lead | tight / normal / high | 8 ea | +30.2% / +25.0% / +56.5% | 11.7% / 11.7% / 7.8% | 4.1% / 8.0% / 0.0% | 0.1263 / 0.1436 / 0.0712 | 8.0 / 14.0 / 23.9 |
 | `gpt-6-luna` | flat | tight / normal / high | 8 ea | +20.4% / +28.6% / +28.6% | 14.1% / 11.7% / 8.6% | 0.0% / 0.0% / 13.6% | 0.1173 / 0.1021 / 0.1771 | 8.0 / 13.9 / 23.9 |
 | `gpt-6-luna` | lead | tight / normal / high | 8 ea | +21.2% / +34.6% / +40.7% | 12.5% / 10.9% / 7.0% | 5.1% / 3.1% / 13.6% | 0.1423 / 0.1152 / 0.1652 | 7.9 / 14.0 / 23.8 |
+| `gemini-3.5-flash-lite` (free tier) | flat | tight / normal / high | 8 ea | +33.8% / +35.1% / +41.6% | 11.7% / 10.9% / 10.2% | 0.0% / 0.0% / 0.0% | 0.1172 / 0.1157 / 0.0977 | 8.0 / 14.0 / 24.0 |
+| `gemini-3.5-flash-lite` (free tier) | lead | tight / normal / high | 8 ea | +30.9% / +34.8% / +50.2% | 12.5% / 10.9% / 8.6% | 0.0% / 2.9% / 0.0% | 0.1153 / 0.1186 / 0.0894 | 8.0 / 13.9 / 23.8 |
 
 #### Subset Spot-Checks (`size=16`, normal budget)
 
@@ -110,6 +112,21 @@ Evaluated on 2 matched episodes per size (`ep_s8_03, ep_s8_07` for 8; `ep_04, ep
 | 8 | 8 (64 runs) | 26.6% / 17.2% | 15.4% | 34.6% | 53.8% (`B7`) | 69.2% (`B12`) | 76.9% (`B12`) |
 | 16 | 8 (128 runs) | 27.3% / 16.4% | 18.4% | 26.7% | 49.5% (`B14`) | 72.8% (`B24`) | 72.8% (`B24`) |
 | 32 | 4 (128 runs) | 27.3% / 16.4% | 18.4% | 26.7% | 53.4% (`B28`) | 68.9% (`B48`) | 72.8% (`B48`) |
+
+### 4. Full Load Curve on a Free Model (`gemini-3.5-flash-lite`, full suites, `normal` budget)
+
+Every episode at every size (8 + 8 + 4 episodes, flat and lead, 40 samples, Google AI Studio free tier, $0). Summary: [`results/gemini_scale_curve.json`](results/gemini_scale_curve.json).
+
+| Size | Cond | n | Norm U (mean) | Per-episode SD | Overclaim | False Rej | Spend / Cap | Scripted Ref Norm U (Full) |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| 8 | flat | 8 | +36.2% | 0.62 | 10.9% | 0.0% | 7 / 7 | +44.5% (`Check-B7`) |
+| 8 | lead | 8 | +30.4% | 0.60 | 7.8% | 15.0% | 7 / 7 | +72.9% (`Lead+Check-B7`) |
+| 16 | flat | 8 | +35.1% | 0.59 | 10.9% | 0.0% | 14 / 14 | +43.3% (`Check-B14`) |
+| 16 | lead | 8 | +34.8% | 0.47 | 10.9% | 2.9% | 13.9 / 14 | +39.8% (`Lead+Check-B14`) |
+| 32 | flat | 4 | +41.1% | 0.37 | 10.9% | 0.0% | 28 / 28 | +49.8% (`Check-B28`) |
+| 32 | lead | 4 | +32.9% | 0.42 | 12.5% | 0.0% | 28 / 28 | +50.1% (`Lead+Check-B28`) |
+
+Reading: Gemini Flash Lite stays below the scripted checker at every size, by 8–15 points flat and by up to 42 points with the lead at size 8, where it over-rejects valid work the lead flagged. Its mean does not fall as load grows, unlike the 2-episode DeepSeek points above (+71% at 8 → about +20% at 16 and 32). Per-episode spread is large (SD 0.4–0.6), so single runs cannot separate sizes reliably; this is why v2 adds repeated epochs per cell.
 
 ---
 
