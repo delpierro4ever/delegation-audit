@@ -1,0 +1,2 @@
+inspect-ai>=0.3.100
+pytest>=8.0

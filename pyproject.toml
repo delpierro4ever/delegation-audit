@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delegation-audit"
+version = "0.2.0"
+description = "Orchestrator verification and load-scaling benchmark under fixed audit budgets."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+inspect = [
+    "inspect-ai>=0.3.100",
+]
+dev = [
+    "pytest>=8.0",
+    "inspect-ai>=0.3.100",
+]
+
+[tool.setuptools.packages.find]
+include = ["core*", "inspect_task*", "scripts*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
