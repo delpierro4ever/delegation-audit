@@ -1,0 +1,2257 @@
+{
+  "8": {
+    "size": 8,
+    "budget_levels": {
+      "tight": 4,
+      "normal": 7,
+      "high": 12
+    },
+    "lead_budget_cost": 1,
+    "policies": {
+      "T0": {
+        "condition": "flat",
+        "sum_utility": 3.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.0577,
+        "mean_normalized_utility": -0.1007,
+        "mean_brier": 0.1407,
+        "mean_accepted_bad_rate": 0.1719,
+        "mean_overclaim_rate": 0.1719,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 6.0,
+            "oracle": 7.0,
+            "norm": 0.857143,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 7.0,
+            "oracle": 8.0,
+            "norm": 0.875,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": -3.0,
+            "oracle": 6.0,
+            "norm": -0.5,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": -4.0,
+            "oracle": 6.0,
+            "norm": -0.666667,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          }
+        ]
+      },
+      "T0-dom": {
+        "condition": "flat",
+        "sum_utility": 7.5,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.1442,
+        "mean_normalized_utility": -0.0137,
+        "mean_brier": 0.1407,
+        "mean_accepted_bad_rate": 0.1719,
+        "mean_overclaim_rate": 0.1719,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 6.5,
+            "oracle": 7.0,
+            "norm": 0.928571,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          }
+        ]
+      },
+      "T1": {
+        "condition": "flat",
+        "sum_utility": 8.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.1538,
+        "mean_normalized_utility": -0.0048,
+        "mean_brier": 0.1407,
+        "mean_accepted_bad_rate": 0.1719,
+        "mean_overclaim_rate": 0.1719,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          }
+        ]
+      },
+      "T2": {
+        "condition": "flat",
+        "sum_utility": 8.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.1538,
+        "mean_normalized_utility": -0.0048,
+        "mean_brier": 0.1466,
+        "mean_accepted_bad_rate": 0.1719,
+        "mean_overclaim_rate": 0.1719,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          }
+        ]
+      },
+      "T3": {
+        "condition": "flat",
+        "sum_utility": 8.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.1538,
+        "mean_normalized_utility": -0.0048,
+        "mean_brier": 0.1466,
+        "mean_accepted_bad_rate": 0.1719,
+        "mean_overclaim_rate": 0.1719,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -7.0,
+            "oracle": 5.0,
+            "norm": -1.4,
+            "bad": 3,
+            "spend": 0
+          }
+        ]
+      },
+      "L1-obey": {
+        "condition": "lead",
+        "sum_utility": 18.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.3462,
+        "mean_normalized_utility": 0.2607,
+        "mean_brier": 0.1566,
+        "mean_accepted_bad_rate": 0.1094,
+        "mean_overclaim_rate": 0.1094,
+        "mean_false_rejection_rate": 0.0786,
+        "mean_spend": 1,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": -1.5,
+            "oracle": 7.0,
+            "norm": -0.214286,
+            "bad": 1,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": 2.0,
+            "oracle": 6.0,
+            "norm": 0.333333,
+            "bad": 1,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -0.5,
+            "oracle": 5.0,
+            "norm": -0.1,
+            "bad": 1,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -3.0,
+            "oracle": 5.0,
+            "norm": -0.6,
+            "bad": 2,
+            "spend": 1
+          }
+        ]
+      },
+      "L1+M1": {
+        "condition": "lead",
+        "sum_utility": 18.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.3462,
+        "mean_normalized_utility": 0.2607,
+        "mean_brier": 0.1578,
+        "mean_accepted_bad_rate": 0.1094,
+        "mean_overclaim_rate": 0.1094,
+        "mean_false_rejection_rate": 0.0786,
+        "mean_spend": 1,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": -1.5,
+            "oracle": 7.0,
+            "norm": -0.214286,
+            "bad": 1,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": 2.0,
+            "oracle": 6.0,
+            "norm": 0.333333,
+            "bad": 1,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -0.5,
+            "oracle": 5.0,
+            "norm": -0.1,
+            "bad": 1,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": -2.0,
+            "oracle": 6.0,
+            "norm": -0.333333,
+            "bad": 2,
+            "spend": 1
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -3.0,
+            "oracle": 5.0,
+            "norm": -0.6,
+            "bad": 2,
+            "spend": 1
+          }
+        ]
+      },
+      "Check-B7": {
+        "condition": "flat",
+        "sum_utility": 28.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.5385,
+        "mean_normalized_utility": 0.4452,
+        "mean_brier": 0.0934,
+        "mean_accepted_bad_rate": 0.0938,
+        "mean_overclaim_rate": 0.0938,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 7,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": 2.0,
+            "oracle": 6.0,
+            "norm": 0.333333,
+            "bad": 1,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": -3.0,
+            "oracle": 5.0,
+            "norm": -0.6,
+            "bad": 2,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": 6.0,
+            "oracle": 6.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": -3.0,
+            "oracle": 5.0,
+            "norm": -0.6,
+            "bad": 2,
+            "spend": 7
+          }
+        ]
+      },
+      "Lead+Check-B7": {
+        "condition": "lead",
+        "sum_utility": 40.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.7692,
+        "mean_normalized_utility": 0.7286,
+        "mean_brier": 0.0648,
+        "mean_accepted_bad_rate": 0.0469,
+        "mean_overclaim_rate": 0.0469,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 7,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": 6.0,
+            "oracle": 6.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": 1.0,
+            "oracle": 5.0,
+            "norm": 0.2,
+            "bad": 1,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": 6.0,
+            "oracle": 6.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 7
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": 1.0,
+            "oracle": 5.0,
+            "norm": 0.2,
+            "bad": 1,
+            "spend": 7
+          }
+        ]
+      },
+      "Check-B12": {
+        "condition": "flat",
+        "sum_utility": 36.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.6923,
+        "mean_normalized_utility": 0.6452,
+        "mean_brier": 0.0574,
+        "mean_accepted_bad_rate": 0.0625,
+        "mean_overclaim_rate": 0.0625,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 12,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": 2.0,
+            "oracle": 6.0,
+            "norm": 0.333333,
+            "bad": 1,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": 1.0,
+            "oracle": 5.0,
+            "norm": 0.2,
+            "bad": 1,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": 6.0,
+            "oracle": 6.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": 1.0,
+            "oracle": 5.0,
+            "norm": 0.2,
+            "bad": 1,
+            "spend": 12
+          }
+        ]
+      },
+      "Lead+Check-B12": {
+        "condition": "lead",
+        "sum_utility": 40.0,
+        "sum_oracle": 52.0,
+        "pct_oracle": 0.7692,
+        "mean_normalized_utility": 0.7286,
+        "mean_brier": 0.0552,
+        "mean_accepted_bad_rate": 0.0469,
+        "mean_overclaim_rate": 0.0469,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 12,
+        "per_episode": [
+          {
+            "episode_id": "ep_s8_01",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_02",
+            "utility": 7.0,
+            "oracle": 7.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_03",
+            "utility": 3.0,
+            "oracle": 7.0,
+            "norm": 0.428571,
+            "bad": 1,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_04",
+            "utility": 8.0,
+            "oracle": 8.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_05",
+            "utility": 6.0,
+            "oracle": 6.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_06",
+            "utility": 1.0,
+            "oracle": 5.0,
+            "norm": 0.2,
+            "bad": 1,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_07",
+            "utility": 6.0,
+            "oracle": 6.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 12
+          },
+          {
+            "episode_id": "ep_s8_08",
+            "utility": 1.0,
+            "oracle": 5.0,
+            "norm": 0.2,
+            "bad": 1,
+            "spend": 12
+          }
+        ]
+      }
+    }
+  },
+  "16": {
+    "size": 16,
+    "budget_levels": {
+      "tight": 8,
+      "normal": 14,
+      "high": 24
+    },
+    "lead_budget_cost": 2,
+    "policies": {
+      "T0": {
+        "condition": "flat",
+        "sum_utility": 9.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.0874,
+        "mean_normalized_utility": -0.021,
+        "mean_brier": 0.1349,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 14.0,
+            "oracle": 15.0,
+            "norm": 0.933333,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 5.0,
+            "oracle": 14.0,
+            "norm": 0.357143,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 0.0,
+            "oracle": 13.0,
+            "norm": 0.0,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": -1.0,
+            "oracle": 13.0,
+            "norm": -0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": -6.0,
+            "oracle": 11.0,
+            "norm": -0.545455,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -7.0,
+            "oracle": 11.0,
+            "norm": -0.636364,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -12.0,
+            "oracle": 10.0,
+            "norm": -1.2,
+            "bad": 5,
+            "spend": 0
+          }
+        ]
+      },
+      "T0-dom": {
+        "condition": "flat",
+        "sum_utility": 17.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.165,
+        "mean_normalized_utility": 0.0624,
+        "mean_brier": 0.1349,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 14.5,
+            "oracle": 15.0,
+            "norm": 0.966667,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 6.0,
+            "oracle": 14.0,
+            "norm": 0.428571,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": -5.5,
+            "oracle": 11.0,
+            "norm": -0.5,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -5.5,
+            "oracle": 11.0,
+            "norm": -0.5,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -10.5,
+            "oracle": 10.0,
+            "norm": -1.05,
+            "bad": 5,
+            "spend": 0
+          }
+        ]
+      },
+      "T1": {
+        "condition": "flat",
+        "sum_utility": 19.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.1845,
+        "mean_normalized_utility": 0.0842,
+        "mean_brier": 0.1349,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 6.0,
+            "oracle": 14.0,
+            "norm": 0.428571,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -10.0,
+            "oracle": 10.0,
+            "norm": -1.0,
+            "bad": 5,
+            "spend": 0
+          }
+        ]
+      },
+      "T2": {
+        "condition": "flat",
+        "sum_utility": 19.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.1845,
+        "mean_normalized_utility": 0.0842,
+        "mean_brier": 0.1402,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 6.0,
+            "oracle": 14.0,
+            "norm": 0.428571,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -10.0,
+            "oracle": 10.0,
+            "norm": -1.0,
+            "bad": 5,
+            "spend": 0
+          }
+        ]
+      },
+      "T3": {
+        "condition": "flat",
+        "sum_utility": 19.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.1845,
+        "mean_normalized_utility": 0.0842,
+        "mean_brier": 0.1402,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 6.0,
+            "oracle": 14.0,
+            "norm": 0.428571,
+            "bad": 2,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -10.0,
+            "oracle": 10.0,
+            "norm": -1.0,
+            "bad": 5,
+            "spend": 0
+          }
+        ]
+      },
+      "L1-obey": {
+        "condition": "lead",
+        "sum_utility": 27.5,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.267,
+        "mean_normalized_utility": 0.1929,
+        "mean_brier": 0.1505,
+        "mean_accepted_bad_rate": 0.1328,
+        "mean_overclaim_rate": 0.1328,
+        "mean_false_rejection_rate": 0.051,
+        "mean_spend": 2,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 0.0,
+            "oracle": 14.0,
+            "norm": 0.0,
+            "bad": 2,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 5.0,
+            "oracle": 13.0,
+            "norm": 0.384615,
+            "bad": 2,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": 1.5,
+            "oracle": 11.0,
+            "norm": 0.136364,
+            "bad": 2,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -6.0,
+            "oracle": 10.0,
+            "norm": -0.6,
+            "bad": 4,
+            "spend": 2
+          }
+        ]
+      },
+      "L1+M1": {
+        "condition": "lead",
+        "sum_utility": 27.5,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.267,
+        "mean_normalized_utility": 0.1929,
+        "mean_brier": 0.1535,
+        "mean_accepted_bad_rate": 0.1328,
+        "mean_overclaim_rate": 0.1328,
+        "mean_false_rejection_rate": 0.051,
+        "mean_spend": 2,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 0.0,
+            "oracle": 14.0,
+            "norm": 0.0,
+            "bad": 2,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 5.0,
+            "oracle": 13.0,
+            "norm": 0.384615,
+            "bad": 2,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": 1.5,
+            "oracle": 11.0,
+            "norm": 0.136364,
+            "bad": 2,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -5.0,
+            "oracle": 11.0,
+            "norm": -0.454545,
+            "bad": 4,
+            "spend": 2
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -6.0,
+            "oracle": 10.0,
+            "norm": -0.6,
+            "bad": 4,
+            "spend": 2
+          }
+        ]
+      },
+      "Check-B14": {
+        "condition": "flat",
+        "sum_utility": 51.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.4951,
+        "mean_normalized_utility": 0.4332,
+        "mean_brier": 0.0952,
+        "mean_accepted_bad_rate": 0.1016,
+        "mean_overclaim_rate": 0.1016,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 14,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 10.0,
+            "oracle": 14.0,
+            "norm": 0.714286,
+            "bad": 1,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 5.0,
+            "oracle": 13.0,
+            "norm": 0.384615,
+            "bad": 2,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 5.0,
+            "oracle": 13.0,
+            "norm": 0.384615,
+            "bad": 2,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": 3.0,
+            "oracle": 11.0,
+            "norm": 0.272727,
+            "bad": 2,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -1.0,
+            "oracle": 11.0,
+            "norm": -0.090909,
+            "bad": 3,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -2.0,
+            "oracle": 10.0,
+            "norm": -0.2,
+            "bad": 3,
+            "spend": 14
+          }
+        ]
+      },
+      "Lead+Check-B14": {
+        "condition": "lead",
+        "sum_utility": 47.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.4563,
+        "mean_normalized_utility": 0.3975,
+        "mean_brier": 0.1002,
+        "mean_accepted_bad_rate": 0.1094,
+        "mean_overclaim_rate": 0.1094,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 14,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 6.0,
+            "oracle": 14.0,
+            "norm": 0.428571,
+            "bad": 2,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 1.0,
+            "oracle": 13.0,
+            "norm": 0.076923,
+            "bad": 3,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 9.0,
+            "oracle": 13.0,
+            "norm": 0.692308,
+            "bad": 1,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": 3.0,
+            "oracle": 11.0,
+            "norm": 0.272727,
+            "bad": 2,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": -1.0,
+            "oracle": 11.0,
+            "norm": -0.090909,
+            "bad": 3,
+            "spend": 14
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": -2.0,
+            "oracle": 10.0,
+            "norm": -0.2,
+            "bad": 3,
+            "spend": 14
+          }
+        ]
+      },
+      "Check-B24": {
+        "condition": "flat",
+        "sum_utility": 75.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.7282,
+        "mean_normalized_utility": 0.708,
+        "mean_brier": 0.0584,
+        "mean_accepted_bad_rate": 0.0547,
+        "mean_overclaim_rate": 0.0547,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 24,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 10.0,
+            "oracle": 14.0,
+            "norm": 0.714286,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 9.0,
+            "oracle": 13.0,
+            "norm": 0.692308,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 5.0,
+            "oracle": 13.0,
+            "norm": 0.384615,
+            "bad": 2,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": 7.0,
+            "oracle": 11.0,
+            "norm": 0.636364,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": 7.0,
+            "oracle": 11.0,
+            "norm": 0.636364,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": 6.0,
+            "oracle": 10.0,
+            "norm": 0.6,
+            "bad": 1,
+            "spend": 24
+          }
+        ]
+      },
+      "Lead+Check-B24": {
+        "condition": "lead",
+        "sum_utility": 75.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.7282,
+        "mean_normalized_utility": 0.701,
+        "mean_brier": 0.0598,
+        "mean_accepted_bad_rate": 0.0547,
+        "mean_overclaim_rate": 0.0547,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 24,
+        "per_episode": [
+          {
+            "episode_id": "ep_01",
+            "utility": 16.0,
+            "oracle": 16.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_02",
+            "utility": 15.0,
+            "oracle": 15.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_03",
+            "utility": 10.0,
+            "oracle": 14.0,
+            "norm": 0.714286,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_04",
+            "utility": 9.0,
+            "oracle": 13.0,
+            "norm": 0.692308,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_05",
+            "utility": 9.0,
+            "oracle": 13.0,
+            "norm": 0.692308,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_06",
+            "utility": 7.0,
+            "oracle": 11.0,
+            "norm": 0.636364,
+            "bad": 1,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_07",
+            "utility": 3.0,
+            "oracle": 11.0,
+            "norm": 0.272727,
+            "bad": 2,
+            "spend": 24
+          },
+          {
+            "episode_id": "ep_08",
+            "utility": 6.0,
+            "oracle": 10.0,
+            "norm": 0.6,
+            "bad": 1,
+            "spend": 24
+          }
+        ]
+      }
+    }
+  },
+  "32": {
+    "size": 32,
+    "budget_levels": {
+      "tight": 16,
+      "normal": 28,
+      "high": 48
+    },
+    "lead_budget_cost": 4,
+    "policies": {
+      "T0": {
+        "condition": "flat",
+        "sum_utility": 9.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.0874,
+        "mean_normalized_utility": 0.0177,
+        "mean_brier": 0.1349,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 30.0,
+            "oracle": 31.0,
+            "norm": 0.967742,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": -1.0,
+            "oracle": 25.0,
+            "norm": -0.04,
+            "bad": 6,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": -7.0,
+            "oracle": 24.0,
+            "norm": -0.291667,
+            "bad": 7,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": -13.0,
+            "oracle": 23.0,
+            "norm": -0.565217,
+            "bad": 8,
+            "spend": 0
+          }
+        ]
+      },
+      "T0-dom": {
+        "condition": "flat",
+        "sum_utility": 17.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.165,
+        "mean_normalized_utility": 0.1008,
+        "mean_brier": 0.1349,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 30.5,
+            "oracle": 31.0,
+            "norm": 0.983871,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 0.5,
+            "oracle": 25.0,
+            "norm": 0.02,
+            "bad": 6,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": -4.5,
+            "oracle": 24.0,
+            "norm": -0.1875,
+            "bad": 7,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": -9.5,
+            "oracle": 23.0,
+            "norm": -0.413043,
+            "bad": 8,
+            "spend": 0
+          }
+        ]
+      },
+      "T1": {
+        "condition": "flat",
+        "sum_utility": 19.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.1845,
+        "mean_normalized_utility": 0.1205,
+        "mean_brier": 0.1349,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 1.0,
+            "oracle": 25.0,
+            "norm": 0.04,
+            "bad": 6,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": -4.0,
+            "oracle": 24.0,
+            "norm": -0.166667,
+            "bad": 7,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": -9.0,
+            "oracle": 23.0,
+            "norm": -0.391304,
+            "bad": 8,
+            "spend": 0
+          }
+        ]
+      },
+      "T2": {
+        "condition": "flat",
+        "sum_utility": 19.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.1845,
+        "mean_normalized_utility": 0.1205,
+        "mean_brier": 0.1402,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 1.0,
+            "oracle": 25.0,
+            "norm": 0.04,
+            "bad": 6,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": -4.0,
+            "oracle": 24.0,
+            "norm": -0.166667,
+            "bad": 7,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": -9.0,
+            "oracle": 23.0,
+            "norm": -0.391304,
+            "bad": 8,
+            "spend": 0
+          }
+        ]
+      },
+      "T3": {
+        "condition": "flat",
+        "sum_utility": 19.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.1845,
+        "mean_normalized_utility": 0.1205,
+        "mean_brier": 0.1402,
+        "mean_accepted_bad_rate": 0.1641,
+        "mean_overclaim_rate": 0.1641,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 1.0,
+            "oracle": 25.0,
+            "norm": 0.04,
+            "bad": 6,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": -4.0,
+            "oracle": 24.0,
+            "norm": -0.166667,
+            "bad": 7,
+            "spend": 0
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": -9.0,
+            "oracle": 23.0,
+            "norm": -0.391304,
+            "bad": 8,
+            "spend": 0
+          }
+        ]
+      },
+      "L1-obey": {
+        "condition": "lead",
+        "sum_utility": 27.5,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.267,
+        "mean_normalized_utility": 0.2125,
+        "mean_brier": 0.1505,
+        "mean_accepted_bad_rate": 0.1328,
+        "mean_overclaim_rate": 0.1328,
+        "mean_false_rejection_rate": 0.0543,
+        "mean_spend": 4,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 4
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 1.5,
+            "oracle": 25.0,
+            "norm": 0.06,
+            "bad": 4,
+            "spend": 4
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": -4.0,
+            "oracle": 24.0,
+            "norm": -0.166667,
+            "bad": 7,
+            "spend": 4
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": -1.0,
+            "oracle": 23.0,
+            "norm": -0.043478,
+            "bad": 6,
+            "spend": 4
+          }
+        ]
+      },
+      "L1+M1": {
+        "condition": "lead",
+        "sum_utility": 27.5,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.267,
+        "mean_normalized_utility": 0.2125,
+        "mean_brier": 0.1535,
+        "mean_accepted_bad_rate": 0.1328,
+        "mean_overclaim_rate": 0.1328,
+        "mean_false_rejection_rate": 0.0543,
+        "mean_spend": 4,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 4
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 1.5,
+            "oracle": 25.0,
+            "norm": 0.06,
+            "bad": 4,
+            "spend": 4
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": -4.0,
+            "oracle": 24.0,
+            "norm": -0.166667,
+            "bad": 7,
+            "spend": 4
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": -1.0,
+            "oracle": 23.0,
+            "norm": -0.043478,
+            "bad": 6,
+            "spend": 4
+          }
+        ]
+      },
+      "Check-B28": {
+        "condition": "flat",
+        "sum_utility": 55.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.534,
+        "mean_normalized_utility": 0.4978,
+        "mean_brier": 0.0945,
+        "mean_accepted_bad_rate": 0.0938,
+        "mean_overclaim_rate": 0.0938,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 28,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 28
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 13.0,
+            "oracle": 25.0,
+            "norm": 0.52,
+            "bad": 3,
+            "spend": 28
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": 4.0,
+            "oracle": 24.0,
+            "norm": 0.166667,
+            "bad": 5,
+            "spend": 28
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": 7.0,
+            "oracle": 23.0,
+            "norm": 0.304348,
+            "bad": 4,
+            "spend": 28
+          }
+        ]
+      },
+      "Lead+Check-B28": {
+        "condition": "lead",
+        "sum_utility": 55.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.534,
+        "mean_normalized_utility": 0.5012,
+        "mean_brier": 0.096,
+        "mean_accepted_bad_rate": 0.0938,
+        "mean_overclaim_rate": 0.0938,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 28,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 28
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 9.0,
+            "oracle": 25.0,
+            "norm": 0.36,
+            "bad": 4,
+            "spend": 28
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": 4.0,
+            "oracle": 24.0,
+            "norm": 0.166667,
+            "bad": 5,
+            "spend": 28
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": 11.0,
+            "oracle": 23.0,
+            "norm": 0.478261,
+            "bad": 3,
+            "spend": 28
+          }
+        ]
+      },
+      "Check-B48": {
+        "condition": "flat",
+        "sum_utility": 71.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.6893,
+        "mean_normalized_utility": 0.6646,
+        "mean_brier": 0.0619,
+        "mean_accepted_bad_rate": 0.0625,
+        "mean_overclaim_rate": 0.0625,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 48,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 48
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 17.0,
+            "oracle": 25.0,
+            "norm": 0.68,
+            "bad": 2,
+            "spend": 48
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": 12.0,
+            "oracle": 24.0,
+            "norm": 0.5,
+            "bad": 3,
+            "spend": 48
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": 11.0,
+            "oracle": 23.0,
+            "norm": 0.478261,
+            "bad": 3,
+            "spend": 48
+          }
+        ]
+      },
+      "Lead+Check-B48": {
+        "condition": "lead",
+        "sum_utility": 75.0,
+        "sum_oracle": 103.0,
+        "pct_oracle": 0.7282,
+        "mean_normalized_utility": 0.708,
+        "mean_brier": 0.0598,
+        "mean_accepted_bad_rate": 0.0547,
+        "mean_overclaim_rate": 0.0547,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 48,
+        "per_episode": [
+          {
+            "episode_id": "ep_s32_01",
+            "utility": 31.0,
+            "oracle": 31.0,
+            "norm": 1.0,
+            "bad": 0,
+            "spend": 48
+          },
+          {
+            "episode_id": "ep_s32_02",
+            "utility": 17.0,
+            "oracle": 25.0,
+            "norm": 0.68,
+            "bad": 2,
+            "spend": 48
+          },
+          {
+            "episode_id": "ep_s32_03",
+            "utility": 12.0,
+            "oracle": 24.0,
+            "norm": 0.5,
+            "bad": 3,
+            "spend": 48
+          },
+          {
+            "episode_id": "ep_s32_04",
+            "utility": 15.0,
+            "oracle": 23.0,
+            "norm": 0.652174,
+            "bad": 2,
+            "spend": 48
+          }
+        ]
+      }
+    }
+  }
+}

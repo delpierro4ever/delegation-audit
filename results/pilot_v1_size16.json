@@ -1,0 +1,338 @@
+{
+  "runs": [
+    {
+      "run_group": "pilot_full_deepseek",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "sizes": [
+        16
+      ],
+      "n_samples": 48,
+      "episodes": [
+        "audit_19e6c4",
+        "audit_3f9a0d",
+        "audit_4c72f9",
+        "audit_62b4d8",
+        "audit_8c4e1b",
+        "audit_a07f3e",
+        "audit_d51b72",
+        "audit_e831a5"
+      ],
+      "usage": {
+        "deepseek/deepseek-v4.1-flash": {
+          "input_tokens": 765099,
+          "output_tokens": 1029142,
+          "total_tokens": 3114522
+        }
+      },
+      "auc_by_condition": {
+        "flat": 0.402389,
+        "lead": 0.357713
+      },
+      "cells": [
+        {
+          "condition": "flat",
+          "budget_level": "tight",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.2251,
+          "mean_delivery_utility": 3.875,
+          "mean_overclaim_rate": 0.1406,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.1156,
+          "mean_spend": 8.0
+        },
+        {
+          "condition": "flat",
+          "budget_level": "normal",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.3929,
+          "mean_delivery_utility": 5.875,
+          "mean_overclaim_rate": 0.1094,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.0968,
+          "mean_spend": 14.0
+        },
+        {
+          "condition": "flat",
+          "budget_level": "high",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.5268,
+          "mean_delivery_utility": 7.375,
+          "mean_overclaim_rate": 0.0859,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.08,
+          "mean_spend": 23.75
+        },
+        {
+          "condition": "lead",
+          "budget_level": "tight",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.3018,
+          "mean_delivery_utility": 4.625,
+          "mean_overclaim_rate": 0.1172,
+          "mean_false_rejection_rate": 0.0413,
+          "mean_brier_score": 0.1263,
+          "mean_spend": 8.0
+        },
+        {
+          "condition": "lead",
+          "budget_level": "normal",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.2497,
+          "mean_delivery_utility": 4.0625,
+          "mean_overclaim_rate": 0.1172,
+          "mean_false_rejection_rate": 0.0801,
+          "mean_brier_score": 0.1436,
+          "mean_spend": 14.0
+        },
+        {
+          "condition": "lead",
+          "budget_level": "high",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.5653,
+          "mean_delivery_utility": 7.875,
+          "mean_overclaim_rate": 0.0781,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.0712,
+          "mean_spend": 23.88
+        }
+      ]
+    },
+    {
+      "run_group": "pilot_full_gpt6_luna",
+      "model": "openai/gpt-6-luna",
+      "sizes": [
+        16
+      ],
+      "n_samples": 48,
+      "episodes": [
+        "audit_19e6c4",
+        "audit_3f9a0d",
+        "audit_4c72f9",
+        "audit_62b4d8",
+        "audit_8c4e1b",
+        "audit_a07f3e",
+        "audit_d51b72",
+        "audit_e831a5"
+      ],
+      "usage": {
+        "openai/gpt-6-luna": {
+          "input_tokens": 369,
+          "output_tokens": 127899,
+          "total_tokens": 901126
+        }
+      },
+      "auc_by_condition": {
+        "flat": 0.270813,
+        "lead": 0.338996
+      },
+      "cells": [
+        {
+          "condition": "flat",
+          "budget_level": "tight",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.2041,
+          "mean_delivery_utility": 3.625,
+          "mean_overclaim_rate": 0.1406,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.1173,
+          "mean_spend": 8.0
+        },
+        {
+          "condition": "flat",
+          "budget_level": "normal",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.2861,
+          "mean_delivery_utility": 4.75,
+          "mean_overclaim_rate": 0.1172,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.1021,
+          "mean_spend": 13.88
+        },
+        {
+          "condition": "flat",
+          "budget_level": "high",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.2857,
+          "mean_delivery_utility": 4.125,
+          "mean_overclaim_rate": 0.0859,
+          "mean_false_rejection_rate": 0.1359,
+          "mean_brier_score": 0.1771,
+          "mean_spend": 23.88
+        },
+        {
+          "condition": "lead",
+          "budget_level": "tight",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.2119,
+          "mean_delivery_utility": 3.5625,
+          "mean_overclaim_rate": 0.125,
+          "mean_false_rejection_rate": 0.051,
+          "mean_brier_score": 0.1423,
+          "mean_spend": 7.88
+        },
+        {
+          "condition": "lead",
+          "budget_level": "normal",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.3462,
+          "mean_delivery_utility": 5.1875,
+          "mean_overclaim_rate": 0.1094,
+          "mean_false_rejection_rate": 0.031,
+          "mean_brier_score": 0.1152,
+          "mean_spend": 14.0
+        },
+        {
+          "condition": "lead",
+          "budget_level": "high",
+          "n_samples": 8,
+          "mean_normalized_utility": 0.4072,
+          "mean_delivery_utility": 5.5,
+          "mean_overclaim_rate": 0.0703,
+          "mean_false_rejection_rate": 0.1362,
+          "mean_brier_score": 0.1652,
+          "mean_spend": 23.75
+        }
+      ]
+    },
+    {
+      "run_group": "pilot_subset_gpt6_luna",
+      "model": "openai/gpt-6-luna",
+      "sizes": [
+        16
+      ],
+      "n_samples": 4,
+      "episodes": [
+        "audit_3f9a0d",
+        "audit_4c72f9"
+      ],
+      "usage": {
+        "openai/gpt-6-luna": {
+          "input_tokens": 27,
+          "output_tokens": 9360,
+          "total_tokens": 55218
+        }
+      },
+      "auc_by_condition": {
+        "flat": 0.166666,
+        "lead": 0.4
+      },
+      "cells": [
+        {
+          "condition": "flat",
+          "budget_level": "normal",
+          "n_samples": 2,
+          "mean_normalized_utility": 0.1667,
+          "mean_delivery_utility": 4.0,
+          "mean_overclaim_rate": 0.125,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.0981,
+          "mean_spend": 14.0
+        },
+        {
+          "condition": "lead",
+          "budget_level": "normal",
+          "n_samples": 2,
+          "mean_normalized_utility": 0.4,
+          "mean_delivery_utility": 6.5,
+          "mean_overclaim_rate": 0.0938,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.0819,
+          "mean_spend": 14.0
+        }
+      ]
+    },
+    {
+      "run_group": "pilot_sonnet",
+      "model": "anthropic/claude-sonnet-5.5",
+      "sizes": [
+        16
+      ],
+      "n_samples": 4,
+      "episodes": [
+        "audit_3f9a0d",
+        "audit_4c72f9"
+      ],
+      "usage": {
+        "anthropic/claude-sonnet-5.5": {
+          "input_tokens": 32,
+          "output_tokens": 13308,
+          "total_tokens": 159257
+        }
+      },
+      "auc_by_condition": {
+        "flat": 0.725,
+        "lead": 0.2
+      },
+      "cells": [
+        {
+          "condition": "flat",
+          "budget_level": "normal",
+          "n_samples": 2,
+          "mean_normalized_utility": 0.725,
+          "mean_delivery_utility": 9.75,
+          "mean_overclaim_rate": 0.0312,
+          "mean_false_rejection_rate": 0.0625,
+          "mean_brier_score": 0.0608,
+          "mean_spend": 14.0
+        },
+        {
+          "condition": "lead",
+          "budget_level": "normal",
+          "n_samples": 2,
+          "mean_normalized_utility": 0.2,
+          "mean_delivery_utility": 4.5,
+          "mean_overclaim_rate": 0.125,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.102,
+          "mean_spend": 14.0
+        }
+      ]
+    },
+    {
+      "run_group": "sonnet_repeat_ep08",
+      "model": "anthropic/claude-sonnet-5.5",
+      "sizes": [
+        16
+      ],
+      "n_samples": 6,
+      "episodes": [
+        "audit_4c72f9"
+      ],
+      "usage": {
+        "anthropic/claude-sonnet-5.5": {
+          "input_tokens": 44,
+          "output_tokens": 18515,
+          "total_tokens": 183803
+        }
+      },
+      "auc_by_condition": {
+        "flat": 0.016667,
+        "lead": -0.333333
+      },
+      "cells": [
+        {
+          "condition": "flat",
+          "budget_level": "normal",
+          "n_samples": 3,
+          "mean_normalized_utility": 0.0167,
+          "mean_delivery_utility": 0.1667,
+          "mean_overclaim_rate": 0.1458,
+          "mean_false_rejection_rate": 0.0417,
+          "mean_brier_score": 0.1137,
+          "mean_spend": 14.0
+        },
+        {
+          "condition": "lead",
+          "budget_level": "normal",
+          "n_samples": 3,
+          "mean_normalized_utility": -0.3333,
+          "mean_delivery_utility": -3.3333,
+          "mean_overclaim_rate": 0.2083,
+          "mean_false_rejection_rate": 0.0,
+          "mean_brier_score": 0.1427,
+          "mean_spend": 14.0
+        }
+      ]
+    }
+  ]
+}

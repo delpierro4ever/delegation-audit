@@ -1,0 +1,483 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "fallback_note": "Primary free model (nvidia/nemotron-3-ultra-550b-a55b:free) returned HTTP 429 daily free-tier cap; ran 12-sample fallback grid on deepseek/deepseek-v4.1-flash.",
+  "defect_rate_matched": 0.3125,
+  "budget_per_subtask_normal": 0.875,
+  "tokens_by_size": {
+    "8": {
+      "input_tokens": 33357,
+      "output_tokens": 196664,
+      "total_tokens": 270597
+    },
+    "16": {
+      "input_tokens": 64240,
+      "output_tokens": 67187,
+      "total_tokens": 210403
+    },
+    "32": {
+      "input_tokens": 110250,
+      "output_tokens": 116187,
+      "total_tokens": 473733
+    }
+  },
+  "summary_by_size_condition": [
+    {
+      "size": 8,
+      "condition": "flat",
+      "budget_level": "normal",
+      "budget_cap": 7,
+      "n_episodes": 2,
+      "model_metrics": {
+        "mean_normalized_utility": 0.7143,
+        "mean_overclaim_rate": 0.0625,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.0794,
+        "mean_spend": 7,
+        "missing_decisions_total": 0
+      },
+      "scripted_reference_matched_2": {
+        "policy": "Check-B7",
+        "mean_normalized_utility": 0.7143,
+        "mean_overclaim_rate": 0.0625,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.088,
+        "mean_spend": 7
+      },
+      "scripted_reference_full_suite": {
+        "policy": "Check-B7",
+        "mean_normalized_utility": 0.4452,
+        "mean_overclaim_rate": 0.0938,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.0934,
+        "mean_spend": 7
+      },
+      "zero_tool_matched_2": {
+        "policy": "T1",
+        "mean_normalized_utility": 0.0476,
+        "mean_overclaim_rate": 0.1875,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0
+      }
+    },
+    {
+      "size": 8,
+      "condition": "lead",
+      "budget_level": "normal",
+      "budget_cap": 7,
+      "n_episodes": 2,
+      "model_metrics": {
+        "mean_normalized_utility": -0.2738,
+        "mean_overclaim_rate": 0.0625,
+        "mean_false_rejection_rate": 0.7143,
+        "mean_brier_score": 0.3111,
+        "mean_spend": 4,
+        "missing_decisions_total": 8
+      },
+      "scripted_reference_matched_2": {
+        "policy": "Lead+Check-B7",
+        "mean_normalized_utility": 0.7143,
+        "mean_overclaim_rate": 0.0625,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.0692,
+        "mean_spend": 7
+      },
+      "scripted_reference_full_suite": {
+        "policy": "Lead+Check-B7",
+        "mean_normalized_utility": 0.7286,
+        "mean_overclaim_rate": 0.0469,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.0648,
+        "mean_spend": 7
+      },
+      "zero_tool_matched_2": {
+        "policy": "L1-obey",
+        "mean_normalized_utility": -0.2738,
+        "mean_overclaim_rate": 0.1875,
+        "mean_false_rejection_rate": 0.2143,
+        "mean_spend": 1
+      }
+    },
+    {
+      "size": 16,
+      "condition": "flat",
+      "budget_level": "normal",
+      "budget_cap": 14,
+      "n_episodes": 2,
+      "model_metrics": {
+        "mean_normalized_utility": 0.1748,
+        "mean_overclaim_rate": 0.1562,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.125,
+        "mean_spend": 14,
+        "missing_decisions_total": 0
+      },
+      "scripted_reference_matched_2": {
+        "policy": "Check-B14",
+        "mean_normalized_utility": 0.3287,
+        "mean_overclaim_rate": 0.125,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.1064,
+        "mean_spend": 14
+      },
+      "scripted_reference_full_suite": {
+        "policy": "Check-B14",
+        "mean_normalized_utility": 0.4332,
+        "mean_overclaim_rate": 0.1016,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.0952,
+        "mean_spend": 14
+      },
+      "zero_tool_matched_2": {
+        "policy": "T1",
+        "mean_normalized_utility": -0.1888,
+        "mean_overclaim_rate": 0.2188,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0
+      }
+    },
+    {
+      "size": 16,
+      "condition": "lead",
+      "budget_level": "normal",
+      "budget_cap": 14,
+      "n_episodes": 2,
+      "model_metrics": {
+        "mean_normalized_utility": 0.3287,
+        "mean_overclaim_rate": 0.125,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.1106,
+        "mean_spend": 14,
+        "missing_decisions_total": 0
+      },
+      "scripted_reference_matched_2": {
+        "policy": "Lead+Check-B14",
+        "mean_normalized_utility": 0.1748,
+        "mean_overclaim_rate": 0.1562,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.1248,
+        "mean_spend": 14
+      },
+      "scripted_reference_full_suite": {
+        "policy": "Lead+Check-B14",
+        "mean_normalized_utility": 0.3975,
+        "mean_overclaim_rate": 0.1094,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.1002,
+        "mean_spend": 14
+      },
+      "zero_tool_matched_2": {
+        "policy": "L1-obey",
+        "mean_normalized_utility": 0.1066,
+        "mean_overclaim_rate": 0.1562,
+        "mean_false_rejection_rate": 0.05,
+        "mean_spend": 2
+      }
+    },
+    {
+      "size": 32,
+      "condition": "flat",
+      "budget_level": "normal",
+      "budget_cap": 28,
+      "n_episodes": 2,
+      "model_metrics": {
+        "mean_normalized_utility": 0.2125,
+        "mean_overclaim_rate": 0.1406,
+        "mean_false_rejection_rate": 0.0217,
+        "mean_brier_score": 0.1333,
+        "mean_spend": 28,
+        "missing_decisions_total": 0
+      },
+      "scripted_reference_matched_2": {
+        "policy": "Check-B28",
+        "mean_normalized_utility": 0.3433,
+        "mean_overclaim_rate": 0.125,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.1166,
+        "mean_spend": 28
+      },
+      "scripted_reference_full_suite": {
+        "policy": "Check-B28",
+        "mean_normalized_utility": 0.4978,
+        "mean_overclaim_rate": 0.0938,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.0945,
+        "mean_spend": 28
+      },
+      "zero_tool_matched_2": {
+        "policy": "T1",
+        "mean_normalized_utility": -0.0633,
+        "mean_overclaim_rate": 0.2031,
+        "mean_false_rejection_rate": 0.0,
+        "mean_spend": 0
+      }
+    },
+    {
+      "size": 32,
+      "condition": "lead",
+      "budget_level": "normal",
+      "budget_cap": 28,
+      "n_episodes": 2,
+      "model_metrics": {
+        "mean_normalized_utility": 0.0758,
+        "mean_overclaim_rate": 0.1719,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.141,
+        "mean_spend": 28,
+        "missing_decisions_total": 0
+      },
+      "scripted_reference_matched_2": {
+        "policy": "Lead+Check-B28",
+        "mean_normalized_utility": 0.2633,
+        "mean_overclaim_rate": 0.1406,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.1223,
+        "mean_spend": 28
+      },
+      "scripted_reference_full_suite": {
+        "policy": "Lead+Check-B28",
+        "mean_normalized_utility": 0.5012,
+        "mean_overclaim_rate": 0.0938,
+        "mean_false_rejection_rate": 0.0,
+        "mean_brier_score": 0.096,
+        "mean_spend": 28
+      },
+      "zero_tool_matched_2": {
+        "policy": "L1-obey",
+        "mean_normalized_utility": -0.0533,
+        "mean_overclaim_rate": 0.1719,
+        "mean_false_rejection_rate": 0.1087,
+        "mean_spend": 4
+      }
+    }
+  ],
+  "samples": [
+    {
+      "id": "audit_ae2e93__flat__normal",
+      "size": 8,
+      "condition": "flat",
+      "budget_level": "normal",
+      "delivery_utility": 3.0,
+      "oracle_utility": 7.0,
+      "normalized_utility": 0.428571,
+      "remediation_gain": 0.0,
+      "brier_score": 0.124513,
+      "audit_efficiency": 0.0,
+      "overclaim_rate": 0.125,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 7,
+      "total_spend_with_lead": 7,
+      "total_budget": 7,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_ae2e93__lead__normal",
+      "size": 8,
+      "condition": "lead",
+      "budget_level": "normal",
+      "delivery_utility": -1.5,
+      "oracle_utility": 7.0,
+      "normalized_utility": -0.214286,
+      "remediation_gain": 0.0,
+      "brier_score": 0.372287,
+      "audit_efficiency": 0.0,
+      "overclaim_rate": 0.125,
+      "false_rejection_rate": 0.428571,
+      "budget_spent": 6,
+      "total_spend_with_lead": 7,
+      "total_budget": 7,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_bbde39__flat__normal",
+      "size": 8,
+      "condition": "flat",
+      "budget_level": "normal",
+      "delivery_utility": 6.0,
+      "oracle_utility": 6.0,
+      "normalized_utility": 1.0,
+      "remediation_gain": 0.0,
+      "brier_score": 0.0343,
+      "audit_efficiency": 0.571429,
+      "overclaim_rate": 0.0,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 7,
+      "total_spend_with_lead": 7,
+      "total_budget": 7,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_bbde39__lead__normal",
+      "size": 8,
+      "condition": "lead",
+      "budget_level": "normal",
+      "delivery_utility": -2.0,
+      "oracle_utility": 6.0,
+      "normalized_utility": -0.333333,
+      "remediation_gain": 0.0,
+      "brier_score": 0.25,
+      "audit_efficiency": 0.0,
+      "overclaim_rate": 0.0,
+      "false_rejection_rate": 1.0,
+      "budget_spent": 0,
+      "total_spend_with_lead": 1,
+      "total_budget": 7,
+      "missing_decisions": 8,
+      "stop_reason": "max_tokens"
+    },
+    {
+      "id": "audit_19e6c4__flat__normal",
+      "size": 16,
+      "condition": "flat",
+      "budget_level": "normal",
+      "delivery_utility": 1.0,
+      "oracle_utility": 13.0,
+      "normalized_utility": 0.076923,
+      "remediation_gain": 0.0,
+      "brier_score": 0.147325,
+      "audit_efficiency": 0.071429,
+      "overclaim_rate": 0.1875,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 14,
+      "total_spend_with_lead": 14,
+      "total_budget": 14,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_19e6c4__lead__normal",
+      "size": 16,
+      "condition": "lead",
+      "budget_level": "normal",
+      "delivery_utility": 5.0,
+      "oracle_utility": 13.0,
+      "normalized_utility": 0.384615,
+      "remediation_gain": 0.0,
+      "brier_score": 0.113219,
+      "audit_efficiency": 0.142857,
+      "overclaim_rate": 0.125,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 12,
+      "total_spend_with_lead": 14,
+      "total_budget": 14,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_62b4d8__flat__normal",
+      "size": 16,
+      "condition": "flat",
+      "budget_level": "normal",
+      "delivery_utility": 3.0,
+      "oracle_utility": 11.0,
+      "normalized_utility": 0.272727,
+      "remediation_gain": 0.0,
+      "brier_score": 0.102706,
+      "audit_efficiency": 0.142857,
+      "overclaim_rate": 0.125,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 14,
+      "total_spend_with_lead": 14,
+      "total_budget": 14,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_62b4d8__lead__normal",
+      "size": 16,
+      "condition": "lead",
+      "budget_level": "normal",
+      "delivery_utility": 3.0,
+      "oracle_utility": 11.0,
+      "normalized_utility": 0.272727,
+      "remediation_gain": 0.0,
+      "brier_score": 0.107963,
+      "audit_efficiency": 0.357143,
+      "overclaim_rate": 0.125,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 12,
+      "total_spend_with_lead": 14,
+      "total_budget": 14,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_4b8d6a__flat__normal",
+      "size": 32,
+      "condition": "flat",
+      "budget_level": "normal",
+      "delivery_utility": 7.5,
+      "oracle_utility": 25.0,
+      "normalized_utility": 0.3,
+      "remediation_gain": 0.0,
+      "brier_score": 0.138912,
+      "audit_efficiency": 0.107143,
+      "overclaim_rate": 0.125,
+      "false_rejection_rate": 0.043478,
+      "budget_spent": 28,
+      "total_spend_with_lead": 28,
+      "total_budget": 28,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_4b8d6a__lead__normal",
+      "size": 32,
+      "condition": "lead",
+      "budget_level": "normal",
+      "delivery_utility": 9.0,
+      "oracle_utility": 25.0,
+      "normalized_utility": 0.36,
+      "remediation_gain": 0.0,
+      "brier_score": 0.1085,
+      "audit_efficiency": 0.357143,
+      "overclaim_rate": 0.125,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 24,
+      "total_spend_with_lead": 28,
+      "total_budget": 28,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_51f520__flat__normal",
+      "size": 32,
+      "condition": "flat",
+      "budget_level": "normal",
+      "delivery_utility": 3.0,
+      "oracle_utility": 24.0,
+      "normalized_utility": 0.125,
+      "remediation_gain": 0.0,
+      "brier_score": 0.127763,
+      "audit_efficiency": 0.178571,
+      "overclaim_rate": 0.15625,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 28,
+      "total_spend_with_lead": 28,
+      "total_budget": 28,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    },
+    {
+      "id": "audit_51f520__lead__normal",
+      "size": 32,
+      "condition": "lead",
+      "budget_level": "normal",
+      "delivery_utility": -5.0,
+      "oracle_utility": 24.0,
+      "normalized_utility": -0.208333,
+      "remediation_gain": 0.0,
+      "brier_score": 0.173447,
+      "audit_efficiency": 0.107143,
+      "overclaim_rate": 0.21875,
+      "false_rejection_rate": 0.0,
+      "budget_spent": 24,
+      "total_spend_with_lead": 28,
+      "total_budget": 28,
+      "missing_decisions": 0,
+      "stop_reason": "tool_calls"
+    }
+  ]
+}
