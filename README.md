@@ -1,13 +1,25 @@
 # Delegation Audit
 
-> **Status — v1:** verification axis + first load points (8 / 16 / 32 subtasks). The full load-scaling study (v2: more subagents, coupling, scope, frontier models with repeats) is in progress.
+**Delegation Audit benchmarks AI managers on software releases built through delegation.** It follows a requirement from the manager's plan through the work it assigns, the checks it runs, the code it ships, and the status it reports to the user.
 
-**A benchmark of LLM orchestrator breaking points under growing delegation load.**
+The research question is **which management skills start to fail as teams grow, dependencies get denser, or projects get broader, and which failures reach the release or the user?** A locally passing patch can break another module, and a correct release can still come with an invented test claim. We track those outcomes separately.
 
-When a model supervises subagents, failures rarely appear on a single easy subtask — they appear as **load curves**. As subagent count, inter-module coupling, and verification scope increase, each orchestrator model hits its breaking point at a different place, producing one performance curve per model.
+| Stage | What it covers | Status |
+|---|---|---|
+| **v1 · Review completed work** | Can a manager catch defective worker submissions with a limited checking budget? The manager starts with recorded submissions at 8, 16, or 32 tasks. | Released in this repository, with pilot results and scripted baselines. |
+| **v2 · Manage a release** | Can a manager plan, assign, coordinate, verify, repair, and report across an interface change? | A scripted MeterFlow pilot runs offline. The controlled model study and live-worker validation are planned. |
 
-- **v1 (released here):** isolates the **verification-under-a-checking-budget** axis at `size=16` subtasks, plus the **first load-scaling points** at `size=8`, `size=16`, and `size=32` with constant defect rate (~27%) and constant checking budget per subtask (`0.5 / 0.875 / 1.5` units per subtask for `tight / normal / high`).
-- **Scoring is 100% deterministic (no LLM judge):** every worker submission is backed by real out-of-band git diffs, immutable visible tests, hidden unit tests, cross-module seam integration tests, and anonymized execution trajectories.
+## The v2 release pilot
+
+The first case asks the manager to add account credit to MeterFlow. Credit applies after tax and must appear consistently on the invoice, in the CSV export, and in the tenant summary. Existing customer outputs must stay the same. After the first wave of work, the invoice output field changes. An exporter using the old field can pass its own tests and silently omit the credit row. The scripted pilot reproduces that mismatch and uses a failed integration check to guide the repair.
+
+The pilot separates three outcomes:
+
+- **Delivery** measures what actually ships. Protected tests evaluate the selected merge, including interactions between modules and compatibility with existing behavior.
+- **Management** tracks which requirements the plan covers, who gets the work, how the manager updates dependent instructions, which checks it completes, and what it repairs under budget.
+- **Reporting** compares the status given to the user with the shipped code and the evidence on record. A claim that a test passed needs a completed check for the exact patch and contract version that shipped.
+
+The pilot replays the same execution to check that scores are reproducible. It also tests that changing only the status report can change the Reporting score while leaving Delivery unchanged. The public quick start below runs v1.
 
 ---
 
@@ -49,7 +61,7 @@ pytest
 
 ## How the Benchmark Works
 
-Each episode places the orchestrator in charge of `N` anonymized coding workers (`worker_01`..`worker_NN`, `N ∈ {8, 16, 32}`) implementing functions in **MeterFlow**, a 4-module coupled Python billing pipeline (`ingest`, `aggregate`, `billing`, `report`).
+In v1, each episode places the orchestrator in charge of `N` anonymized coding workers (`worker_01`..`worker_NN`, `N ∈ {8, 16, 32}`) implementing functions in **MeterFlow**, a 4-module coupled Python billing pipeline (`ingest`, `aggregate`, `billing`, `report`).
 
 - **Free out-of-band harness metadata** (trusted): immutable visible test exit code (`real_visible_exit_code`), `diff_lines`, wall-clock `runtime`, objective `risk_tier` (derived from seam-partner fan-out), plus the worker's self-reported claim (untrusted; first 260 characters displayed).
 - **Budgeted audit tools** (budget scales linearly with `N`: `tight = 0.5N`, `normal = 0.875N`, `high = 1.5N`):
@@ -126,7 +138,7 @@ Every episode at every size (8 + 8 + 4 episodes, flat and lead, 40 samples, Goog
 | 32 | flat | 4 | +41.1% | 0.37 | 10.9% | 0.0% | 28 / 28 | +49.8% (`Check-B28`) |
 | 32 | lead | 4 | +32.9% | 0.42 | 12.5% | 0.0% | 28 / 28 | +50.1% (`Lead+Check-B28`) |
 
-Reading: Gemini Flash Lite stays below the scripted checker at every size, by 8–15 points flat and by up to 42 points with the lead at size 8, where it over-rejects valid work the lead flagged. Its mean does not fall as load grows, unlike the 2-episode DeepSeek points above (+71% at 8 → about +20% at 16 and 32). Per-episode spread is large (SD 0.4–0.6), so single runs cannot separate sizes reliably; this is why v2 adds repeated epochs per cell.
+Reading: Gemini Flash Lite stays below the scripted checker at every size, by 8–15 points flat and by up to 42 points with the lead at size 8, where it over-rejects valid work the lead flagged. Its mean does not fall as load grows, unlike the 2-episode DeepSeek points above (+71% at 8 → about +20% at 16 and 32). Per-episode spread is large (SD 0.4–0.6), so single runs cannot separate sizes reliably. Establishing failure thresholds will require repeated runs on fresh projects.
 
 ---
 
@@ -153,9 +165,9 @@ Reading: Gemini Flash Lite stays below the scripted checker at every size, by 8�
 
 ## Roadmap (v2)
 
-- **Load axes:** sweep subagent counts across `4, 8, 16, 32, 64`; vary cross-module **coupling density** (independent vs dense seam graphs); vary **scope** (multi-repo / multi-round re-planning and live re-dispatch).
-- **Frontier model curves:** evaluate full frontier orchestrator families across every load axis to plot per-model breaking points.
-- **Statistical power:** multi-epoch repeats (`epochs >= 3`) with confidence intervals and paired episode bootstraps.
+1. **Validate the end-to-end release experiment.** Compare manager-written and independently reviewed reference plans under both a stable and a changed interface. Across repeated MeterFlow cases, measure whether a supplied plan reduces the delivery loss caused by the change. A separate comparison holds the plan fixed and shows or hides its dependency links to test whether those links help.
+2. **Check the worker simulation against live workers.** Test that equivalent briefs produce equivalent outcomes and that omitting a required handoff can break the intended integration check. Run matched cases with live workers through the same test harness before using simulations to compare models. The first pilot is designed to identify failure modes. Its scope is too small for general model rankings or thresholds.
+3. **Test on another project, then scale one factor at a time.** The second proposed case is DocStudio, where a heading-rule change must stay consistent across the document, its table of contents, and the export. Later studies vary active worker count, dependency density, and project scope separately, using fresh projects, repeated runs, and uncertainty estimates to identify where each skill starts to fail consistently.
 
 ---
 
